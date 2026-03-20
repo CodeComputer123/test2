@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="View career opportunities at Applied Metals Technologies. Join a growing manufacturing team in Northeast Ohio with competitive benefits and training.">
+<meta name="keywords" content="AMT Careers, manufacturing jobs Cleveland, Wadsworth Ohio jobs, hiring finishing operators, Applied Metals Technologies jobs">
+
+<meta property="og:title" content="Careers | Applied Metals Technologies">
+<meta property="og:description" content="Build your future in advanced manufacturing. We are actively hiring dedicated professionals to join our skilled workforce.">
+<meta property="og:type" content="website">
+
+<title>Careers | Applied Metals Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+    /* Base Styles matching the Design System */
+    html { scroll-behavior: smooth; }
+    :root {
+        --primary-blue: #0a2540;
+        --secondary-blue: #005b96;
+        --accent-gold: #d97706;
+        --light-gray: #f8f9fa;
+        --text-dark: #1e293b;
+        --text-light: #475569;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+    }
+
+    /* Premium Sticky Header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 5%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 1px 15px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .logo-container img { max-height: 65px; transition: transform 0.3s ease; }
+    .logo-container img:hover { transform: scale(1.02); }
+    
+    .nav-menu { display: flex; gap: 30px; align-items: center; }
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+    }
+    .nav-link:hover { color: var(--secondary-blue); }
+    .nav-link.active { color: var(--secondary-blue); border-bottom: 2px solid var(--secondary-blue); padding-bottom: 4px; }
+
+    /* Careers Hero Section */
+    .careers-hero {
+        background: linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.85)), url('fill_team_working.jpg') center/cover no-repeat;
+        color: #ffffff;
+        text-align: center;
+        padding: 120px 20px;
+    }
+    .careers-hero h1 { font-size: 3.5rem; margin-bottom: 15px; letter-spacing: -1px; }
+    .careers-hero p { font-size: 1.25rem; color: #e2e8f0; max-width: 700px; margin: 0 auto 30px; }
+    
+    .btn-gold {
+        background-color: var(--accent-gold);
+        color: #ffffff;
+        padding: 16px 32px;
+        text-decoration: none;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 6px;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+    .btn-gold:hover { background-color: #b45309; transform: translateY(-2px); }
+
+    /* Culture Block */
+    .culture-section {
+        max-width: 1000px;
+        margin: 80px auto;
+        padding: 0 20px;
+        text-align: center;
+    }
+    .culture-section h2 { color: var(--primary-blue); font-size: 2.2rem; margin-bottom: 20px; }
+    .culture-section p { font-size: 1.15rem; color: var(--text-light); margin-bottom: 40px; }
+
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        text-align: left;
+    }
+    .benefit-card {
+        background: var(--light-gray);
+        padding: 30px;
+        border-radius: 8px;
+        border-top: 4px solid var(--secondary-blue);
+    }
+    .benefit-card h3 { color: var(--primary-blue); margin-top: 0; font-size: 1.3rem; }
+    .benefit-card p { font-size: 1rem; color: var(--text-light); margin-bottom: 0; }
+
+    /* Application Section */
+    .apply-section {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 80px 20px;
+        text-align: center;
+        margin-top: 80px;
+    }
+    .apply-box {
+        max-width: 700px;
+        margin: 0 auto;
+        background: rgba(255,255,255,0.05);
+        padding: 40px;
+        border-radius: 12px;
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+    .apply-box h2 { color: var(--accent-gold); font-size: 2rem; margin-top: 0; }
+    .apply-box p { font-size: 1.1rem; color: #cbd5e1; margin-bottom: 30px; }
+    .email-link {
+        display: inline-block;
+        background-color: #ffffff;
+        color: var(--primary-blue);
+        padding: 15px 30px;
+        text-decoration: none;
+        font-weight: 800;
+        font-size: 1.2rem;
+        border-radius: 6px;
+        transition: background 0.3s ease;
+    }
+    .email-link:hover { background-color: var(--light-gray); }
+
+    /* Footer */
+    footer { background-color: var(--primary-blue); color: #ffffff; padding: 30px 20px; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+    .copyright { color: #94a3b8; font-size: 0.9rem; }
+
+    @media (max-width: 900px) { .nav-menu { display: none; } }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <a href="https://www.amtcleveland.com/"><img src="fill_amt_logo.png" alt="Applied Metals Technologies Logo"></a>
+    </div>
+    <nav class="nav-menu">
+        <a href="https://www.amtcleveland.com/" class="nav-link">Home</a>
+        <a href="https://www.amtcleveland.com/about-amt" class="nav-link active">About AMT</a>
+        <a href="https://www.amtcleveland.com/capabilities" class="nav-link">Capabilities</a>
+        <a href="https://www.amtcleveland.com/markets" class="nav-link">Markets</a>
+    </nav>
+</header>
+
+<main>
+    <section class="careers-hero">
+        <h1>Build Your Career with AMT</h1>
+        <p>Join a stable, growing manufacturing company that heavily invests in its facilities, technology, and most importantly, its people.</p>
+        <a href="#apply" class="btn-gold">View Application Details</a>
+    </section>
+
+    <section class="culture-section">
+        <h2>Why Join Our Team?</h2>
+        <p>As a leading multi-facility finishing company in Northeast Ohio, we know that our success is entirely driven by the skill and dedication of our workforce. We strive to provide an environment where you can learn, grow, and build a long-term career.</p>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h3>Stable Growth</h3>
+                <p>We have been established since 2001 and continue to expand our operations and client base across the automotive and aerospace sectors.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Advanced Technology</h3>
+                <p>Work with state-of-the-art robotic finishing systems, automated polishing lines, and modern precision manufacturing equipment.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Safety First Environment</h3>
+                <p>We strictly adhere to 5S organization and Lean Manufacturing principles to ensure a safe, clean, and highly efficient workspace.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="apply-section" id="apply">
+        <div class="apply-box">
+            <h2>Ready to Apply?</h2>
+            <p>We are consistently looking for highly motivated individuals to join our production, quality control, and engineering teams in both Brooklyn Heights and Wadsworth.</p>
+            <p style="margin-bottom: 20px; font-weight: 600;">Please submit your resume directly to our Human Resources department:</p>
+            <a href="mailto:HR@amtcleveland.com" class="email-link">HR@amtcleveland.com</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="copyright">
+        <p>&copy; 2026 Applied Metals Technologies, Ltd. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

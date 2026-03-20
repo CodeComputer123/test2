@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn about Applied Metals Technologies. A Certified Women's Business Enterprise providing ISO 9001:2015 certified finishing, machining, and coating services since 2001.">
+<meta name="keywords" content="About Applied Metals Technologies, AMT Cleveland, Women's Business Enterprise finishing, ITAR compliant aerospace finishing, lean manufacturing Ohio">
+
+<meta property="og:title" content="About AMT | Certified Industrial Finishing Experts">
+<meta property="og:description" content="Established in 2001, AMT is a multi-facility finishing company known across the automotive and aerospace industries for quality and service.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fill_amt_team_or_facility.jpg">
+
+<title>About Us | Applied Metals Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Applied Metals Technologies, Ltd.",
+    "foundingDate": "2001",
+    "description": "A Certified Women's Business Enterprise specializing in custom machining, innovative polishing, and environmentally friendly coatings.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1040 Valley Belt Rd.",
+      "addressLocality": "Brooklyn Heights",
+      "addressRegion": "OH",
+      "postalCode": "44131",
+      "addressCountry": "US"
+    }
+  }
+}
+</script>
+
+<style>
+    /* Smooth scrolling and base resets */
+    html { scroll-behavior: smooth; }
+    :root {
+        --primary-blue: #0a2540;
+        --secondary-blue: #005b96;
+        --accent-gold: #d97706;
+        --light-gray: #f8f9fa;
+        --text-dark: #1e293b;
+        --text-light: #475569;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        overflow-x: hidden;
+    }
+
+    /* Premium Sticky Navigation */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 5%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 1px 15px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .logo-container img {
+        max-height: 60px;
+        transition: transform 0.3s ease;
+    }
+    .logo-container img:hover { transform: scale(1.02); }
+    
+    /* Desktop Navigation Links */
+    .nav-menu {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+    }
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+    }
+    .nav-link:hover { color: var(--secondary-blue); }
+    .nav-link.active {
+        color: var(--secondary-blue);
+        border-bottom: 2px solid var(--secondary-blue);
+        padding-bottom: 4px;
+    }
+    .nav-cta {
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 10px 24px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        margin-left: 15px;
+    }
+    .nav-cta:hover {
+        background-color: var(--primary-blue);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 10px rgba(0, 37, 64, 0.2);
+    }
+
+    /* Hero Section (Inner Page Style) */
+    .inner-hero {
+        background: linear-gradient(rgba(10, 37, 64, 0.92), rgba(10, 37, 64, 0.92)), url('fill_amt_about_hero.jpg') center/cover no-repeat;
+        color: #ffffff;
+        text-align: center;
+        padding: 100px 20px 80px;
+    }
+    .inner-hero h1 {
+        font-size: 3.2rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+        letter-spacing: -1px;
+    }
+    .inner-hero p {
+        font-size: 1.2rem;
+        font-weight: 300;
+        color: #e2e8f0;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    /* Stats & Trust Banner */
+    .trust-banner {
+        display: flex;
+        justify-content: center;
+        gap: 60px;
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 30px 20px;
+        flex-wrap: wrap;
+    }
+    .trust-item { text-align: center; }
+    .trust-number {
+        display: block;
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--accent-gold);
+    }
+    .trust-text {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        font-weight: 600;
+        color: #e0f2fe;
+    }
+
+    /* Z-Pattern Layout Sections */
+    .split-section {
+        display: flex;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 90px 20px;
+        gap: 60px;
+    }
+    .split-reverse {
+        background-color: var(--light-gray);
+        width: 100%;
+    }
+    .split-reverse .split-content-wrapper {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 90px 20px;
+        gap: 60px;
+    }
+    .split-text { flex: 1; }
+    .split-image { flex: 1; position: relative; }
+    .split-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+    .section-label {
+        color: var(--secondary-blue);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        margin-bottom: 10px;
+        display: block;
+    }
+    .split-text h2 {
+        font-size: 2.2rem;
+        color: var(--primary-blue);
+        margin-top: 0;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    .split-text p {
+        font-size: 1.1rem;
+        color: var(--text-light);
+        margin-bottom: 15px;
+    }
+    .split-text ul {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+    .split-text li {
+        font-size: 1.05rem;
+        color: var(--text-dark);
+        margin-bottom: 12px;
+        padding-left: 28px;
+        position: relative;
+        font-weight: 600;
+    }
+    .split-text li::before {
+        content: '✔';
+        color: var(--secondary-blue);
+        position: absolute;
+        left: 0;
+        top: 1px;
+        font-size: 1.1rem;
+    }
+
+    /* Dual Call to Action Block */
+    .dual-cta-section {
+        max-width: 1200px;
+        margin: 80px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+    .cta-card {
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 50px 40px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+    }
+    .cta-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    }
+    .cta-card h3 {
+        font-size: 1.8rem;
+        color: var(--primary-blue);
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+    .cta-card p {
+        color: var(--text-light);
+        margin-bottom: 30px;
+    }
+    .btn-outline {
+        border: 2px solid var(--primary-blue);
+        color: var(--primary-blue);
+        padding: 14px 28px;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 6px;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+    .btn-outline:hover {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 60px 20px 30px;
+        margin-top: 40px;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding-bottom: 40px;
+        margin-bottom: 30px;
+    }
+    .footer-col h4 {
+        color: var(--accent-gold);
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+    }
+    .footer-col p, .footer-col a {
+        color: #cbd5e1;
+        margin: 8px 0;
+        text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+        .nav-menu { display: none; /* Hide standard nav on mobile */ }
+        .split-section, .split-reverse .split-content-wrapper {
+            flex-direction: column;
+            gap: 40px;
+            padding: 60px 20px;
+        }
+        .dual-cta-section { grid-template-columns: 1fr; }
+        .inner-hero h1 { font-size: 2.5rem; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <a href="https://www.amtcleveland.com/"><img src="fill_amt_logo.png" alt="Applied Metals Technologies Logo"></a>
+    </div>
+    
+    <nav class="nav-menu">
+        <a href="https://www.amtcleveland.com/" class="nav-link">Home</a>
+        <a href="https://www.amtcleveland.com/about-amt" class="nav-link active">About AMT</a>
+        <a href="https://www.amtcleveland.com/capabilities" class="nav-link">Capabilities</a>
+        <a href="https://www.amtcleveland.com/markets" class="nav-link">Markets</a>
+        <a href="https://www.amtcleveland.com/about-amt/career-opportunities" class="nav-link">Careers</a>
+        <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="nav-cta">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section class="inner-hero">
+        <h1>Creativity. Quality. Service.</h1>
+        <p>A multi-facility manufacturing partner dedicated to serving the automotive, aerospace, and commercial industries with excellence since 2001.</p>
+    </section>
+
+    <section class="trust-banner">
+        <div class="trust-item">
+            <span class="trust-number">WBENC</span>
+            <span class="trust-text">Certified Business</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-number">ISO 9001:2015</span>
+            <span class="trust-text">Quality Management</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-number">Est. 2001</span>
+            <span class="trust-text">Decades of Expertise</span>
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Our History</span>
+            <h2>Rooted in Northeast Ohio</h2>
+            <p>Established in 2001, Applied Metals Technologies, Ltd. (AMT) is a proud and active member of Northeast Ohio's renowned industrial and manufacturing community. As a fully integrated company, we efficiently supply industry leading manufacturers with exceptional products at competitive pricing.</p>
+            <p>We are a Certified Women's Business Enterprise specializing in custom machining, innovative polishing techniques, and environmentally friendly coatings. From short runs to high volume continuous production, our dedicated team manages all phases of our customers' projects to ensure total success.</p>
+        </div>
+        <div class="split-image">
+            <img src="fill_amt_team_or_facility.jpg" alt="The Applied Metals Technologies team and facility" loading="lazy">
+        </div>
+    </section>
+
+    <section class="split-reverse">
+        <div class="split-content-wrapper">
+            <div class="split-text">
+                <span class="section-label">Strict Compliance</span>
+                <h2>Certifications You Can Trust</h2>
+                <p>Ensuring quality product is the core value at AMT. We do not compromise on compliance. We provide rigorous inspection and testing services specific to each industry we serve to uphold the high standards of our OEM partners.</p>
+                <ul>
+                    <li>Fully integrated ISO 9001:2015 certified company.</li>
+                    <li>ITAR compliant for military and defense projects.</li>
+                    <li>ASNT certified in advanced nondestructive testing.</li>
+                    <li>Certified by all major aerospace manufacturers for shot peening and metallurgical evaluations.</li>
+                </ul>
+            </div>
+            <div class="split-image">
+                <img src="fill_aerospace_testing.jpg" alt="Aerospace compliance and nondestructive testing" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Operational Excellence</span>
+            <h2>Optimized Lean Business Processes</h2>
+            <p>We understand that organized products and streamlined processes lead to greater efficiency and lower costs for you. We maintain procedures utilizing Statistical Process Control to enable us to produce consistently perfect products.</p>
+            <ul>
+                <li>Implementation of the most recent Lean Manufacturing practices.</li>
+                <li>Enactment of strict 5S workplace organization systems.</li>
+                <li>Completion of rigorous Six Sigma projects to minimize variations.</li>
+            </ul>
+        </div>
+        <div class="split-image">
+            <img src="fill_lean_manufacturing.jpg" alt="Lean manufacturing processes on the production floor" loading="lazy">
+        </div>
+    </section>
+
+    <section class="dual-cta-section">
+        <div class="cta-card">
+            <h3>Start a Project</h3>
+            <p>Ready to improve your product finishes, reduce lead times, and avoid wasteful scrap? Speak with our sales engineering team today.</p>
+            <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="nav-cta" style="margin-left: 0;">Contact Sales</a>
+        </div>
+        <div class="cta-card">
+            <h3>Build Your Career</h3>
+            <p>We strongly believe in investing in our employees through state-of-the-art tools and training. Join a team dedicated to innovation.</p>
+            <a href="https://www.amtcleveland.com/about-amt/career-opportunities" class="btn-outline">View Job Openings</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Applied Metals Technologies, Ltd.</h4>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A Certified Women's Business Enterprise providing world-class machining, polishing, and finishing.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Locations</h4>
+            <p>1040 Valley Belt Rd.</p>
+            <p>Brooklyn Heights, OH 44131</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Phone: (216) 741-3236</p>
+            <p>Email: <a href="mailto:sales@amtcleveland.com">sales@amtcleveland.com</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

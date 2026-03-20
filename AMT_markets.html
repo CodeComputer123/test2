@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Applied Metals Technologies serves the automotive, aerospace, and commercial vehicle markets with premium industrial finishing and machining services.">
+<meta name="keywords" content="AMT markets, automotive finishing, aerospace machining, ITAR compliant aerospace, commercial vehicle polishing, Tier 1 OEM supplier">
+
+<meta property="og:title" content="Markets We Serve | Applied Metals Technologies">
+<meta property="og:description" content="Providing specialized machining, finishing, and testing for automotive, aerospace, and commercial vehicle industries.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fill_markets_hero.jpg">
+
+<title>Markets We Serve | Applied Metals Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Markets We Serve | Applied Metals Technologies",
+  "description": "Information on the automotive, aerospace, and commercial vehicle markets served by Applied Metals Technologies.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Applied Metals Technologies, Ltd."
+  }
+}
+</script>
+
+<style>
+    /* Base Styles matching the Design System */
+    html { scroll-behavior: smooth; }
+    :root {
+        --primary-blue: #0a2540;
+        --secondary-blue: #005b96;
+        --accent-gold: #d97706;
+        --light-gray: #f8f9fa;
+        --text-dark: #1e293b;
+        --text-light: #475569;
+        --border-color: #e2e8f0;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        overflow-x: hidden;
+    }
+
+    /* Premium Sticky Header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 5%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 1px 15px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .logo-container img { max-height: 65px; transition: transform 0.3s ease; }
+    .logo-container img:hover { transform: scale(1.02); }
+    
+    .nav-menu { display: flex; gap: 30px; align-items: center; }
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+    }
+    .nav-link:hover { color: var(--secondary-blue); }
+    .nav-link.active { color: var(--secondary-blue); border-bottom: 2px solid var(--secondary-blue); padding-bottom: 4px; }
+    
+    .nav-cta {
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 12px 28px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 91, 150, 0.2);
+        margin-left: 15px;
+    }
+    .nav-cta:hover {
+        background-color: var(--primary-blue);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 12px rgba(0, 37, 64, 0.3);
+    }
+
+    /* Markets Hero Section */
+    .markets-hero {
+        background: linear-gradient(rgba(10, 37, 64, 0.88), rgba(10, 37, 64, 0.88)), url('fill_markets_hero.jpg') center/cover no-repeat fixed;
+        color: #ffffff;
+        text-align: center;
+        padding: 140px 20px;
+    }
+    .markets-hero h1 { font-size: 3.8rem; margin-bottom: 20px; letter-spacing: -1.5px; }
+    .markets-hero p { font-size: 1.3rem; color: #e2e8f0; max-width: 800px; margin: 0 auto; font-weight: 300; }
+
+    /* Z-Pattern Layout Sections */
+    .split-section {
+        display: flex;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        gap: 60px;
+    }
+    .split-reverse {
+        background-color: var(--light-gray);
+        width: 100%;
+    }
+    .split-reverse .split-content-wrapper {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        gap: 60px;
+    }
+    .split-text { flex: 1; }
+    .split-image { flex: 1; position: relative; }
+    .split-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        transition: transform 0.5s ease;
+    }
+    .split-image:hover img { transform: scale(1.02); }
+
+    .section-label {
+        color: var(--secondary-blue);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+        display: block;
+    }
+    .split-text h2 {
+        font-size: 2.5rem;
+        color: var(--primary-blue);
+        margin-top: 0;
+        margin-bottom: 25px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    .split-text p {
+        font-size: 1.15rem;
+        color: var(--text-light);
+        margin-bottom: 20px;
+    }
+
+    .feature-list {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 25px;
+    }
+    .feature-list li {
+        font-size: 1.1rem;
+        color: var(--text-dark);
+        margin-bottom: 14px;
+        padding-left: 32px;
+        position: relative;
+        font-weight: 600;
+    }
+    .feature-list li::before {
+        content: '✔';
+        color: var(--secondary-blue);
+        position: absolute;
+        left: 0;
+        top: 2px;
+        font-size: 1.2rem;
+    }
+
+    /* Final CTA Banner */
+    .action-banner {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 90px 20px;
+        text-align: center;
+        margin-top: 40px;
+    }
+    .action-banner h2 { font-size: 2.6rem; color: #ffffff; margin-bottom: 20px; letter-spacing: -0.5px; }
+    .action-banner p { font-size: 1.2rem; color: #cbd5e1; max-width: 650px; margin: 0 auto 35px; }
+    
+    .btn-primary {
+        background-color: var(--accent-gold);
+        color: #ffffff;
+        padding: 16px 36px;
+        text-decoration: none;
+        font-size: 1.15rem;
+        font-weight: 600;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        display: inline-block;
+        box-shadow: 0 4px 15px rgba(217, 119, 6, 0.3);
+    }
+    .btn-primary:hover {
+        background-color: #b45309;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Footer */
+    footer { background-color: var(--primary-blue); color: #ffffff; padding: 20px 20px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding-bottom: 40px;
+        margin-bottom: 30px;
+        text-align: left;
+    }
+    .footer-col h4 { color: var(--accent-gold); margin-bottom: 20px; font-size: 1.2rem; }
+    .footer-col p, .footer-col a { color: #cbd5e1; margin: 8px 0; text-decoration: none; }
+    .copyright { color: #94a3b8; font-size: 0.9rem; }
+
+    /* Mobile Floating Action Button */
+    .mobile-fab { display: none; }
+
+    @media (max-width: 900px) {
+        .nav-menu { display: none; }
+        .split-section, .split-reverse .split-content-wrapper {
+            flex-direction: column;
+            gap: 40px;
+            padding: 60px 20px;
+        }
+        .markets-hero h1 { font-size: 2.8rem; }
+    }
+
+    @media (max-width: 600px) {
+        .mobile-fab {
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--accent-gold);
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            z-index: 2000;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+        }
+        body { padding-bottom: 60px; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <a href="https://www.amtcleveland.com/"><img src="fill_amt_logo.png" alt="Applied Metals Technologies Logo"></a>
+    </div>
+    <nav class="nav-menu">
+        <a href="https://www.amtcleveland.com/" class="nav-link">Home</a>
+        <a href="https://www.amtcleveland.com/about-amt" class="nav-link">About AMT</a>
+        <a href="https://www.amtcleveland.com/capabilities" class="nav-link">Capabilities</a>
+        <a href="https://www.amtcleveland.com/markets" class="nav-link active">Markets</a>
+        <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="nav-cta">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    <section class="markets-hero">
+        <h1>Markets We Serve</h1>
+        <p>Delivering critical machining, specialized finishing, and certified quality to the most demanding industrial sectors in North America.</p>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">High-Volume Production</span>
+            <h2>Automotive Industry</h2>
+            <p>AMT serves as a trusted Tier 1 and Tier 2 supplier to multiple automotive OEMs. We specialize in delivering high-end finishes and maintaining the operational flexibility required to produce premium products with rapid efficiency.</p>
+            <ul class="feature-list">
+                <li>Comprehensive wheel machining and custom finishing.</li>
+                <li>Minimal setup and incredibly fast changeover times.</li>
+                <li>Integrated warehousing and distribution support.</li>
+            </ul>
+        </div>
+        <div class="split-image">
+            <img src="fill_automotive_market.jpg" alt="Automotive wheel machining and high-end finishes" loading="lazy">
+        </div>
+    </section>
+
+    <section class="split-reverse">
+        <div class="split-content-wrapper">
+            <div class="split-text">
+                <span class="section-label">Precision & Compliance</span>
+                <h2>Aerospace Sector</h2>
+                <p>Safety and compliance are paramount in flight. We specialize in precision metal machining, advanced finishing, shot-peening, and rigorous non-destructive testing for both the military and commercial aircraft industries.</p>
+                <ul class="feature-list">
+                    <li>Fully International Traffic in Arms Regulations (ITAR) compliant.</li>
+                    <li>Military and commercial defense project capabilities.</li>
+                    <li>Specialized non-destructive testing protocols.</li>
+                </ul>
+            </div>
+            <div class="split-image">
+                <img src="fill_aerospace_market.jpg" alt="Precision aerospace component machining" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Durability & Aesthetics</span>
+            <h2>Commercial Vehicle</h2>
+            <p>We provide high-quality, weather-resistant wheel finishes for the commercial truck industry. Our specialized lines also support the processing and polishing of bright-side trailer panels and vital commercial vehicle components.</p>
+            <ul class="feature-list">
+                <li>Automated polishing for bright-side trailer panels.</li>
+                <li>Achieve the look of chrome without the heavy cost of chrome.</li>
+                <li>Rugged finishes designed for extreme road conditions.</li>
+            </ul>
+        </div>
+        <div class="split-image">
+            <img src="fill_commercial_vehicle_market.jpg" alt="Commercial truck wheel finishes and polished trailer panels" loading="lazy">
+        </div>
+    </section>
+
+    <section class="action-banner">
+        <h2>Does Your Industry Demand the Best?</h2>
+        <p>Our engineering experts are ready to review your project specifications and demonstrate how AMT can streamline your supply chain and elevate your product quality.</p>
+        <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="btn-primary">Consult With Our Experts</a>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Applied Metals Technologies, Ltd.</h4>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A Certified Women's Business Enterprise providing world-class machining, polishing, and finishing.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Locations</h4>
+            <p>1040 Valley Belt Rd.</p>
+            <p>Brooklyn Heights, OH 44131</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Phone: (216) 741-3236</p>
+            <p>Email: <a href="mailto:sales@amtcleveland.com">sales@amtcleveland.com</a></p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 Applied Metals Technologies, Ltd. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<a href="https://www.amtcleveland.com/about-amt/contact-amt" class="mobile-fab">Contact Us</a>
+
+</body>
+</html>

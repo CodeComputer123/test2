@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Applied Metals Technologies provides liquid paint, electrostatic powder-coating, robotic finishing, and lost wax patterns for automotive and aerospace OEMs.">
+<meta name="keywords" content="liquid paint, electrostatic powder-coating, robotic finishing, lost wax patterns, Applied Metals Technologies, Cleveland Ohio finishing">
+
+<meta property="og:title" content="Applied Metals Technologies | Premium Industrial Finishing">
+<meta property="og:description" content="Certified Women's Business Enterprise providing machining, polishing, and finishing to prominent manufacturers demanding the best in quality, service, and price.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fill_amt_facility.jpg">
+
+<title>Applied Metals Technologies | Industrial Painting & Robotic Finishing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Applied Metals Technologies, Ltd.",
+  "image": "fill_amt_logo.png",
+  "description": "Providing liquid paint, electrostatic powder-coating, robotic finishing, and lost wax patterns to prominent manufacturers.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cleveland",
+    "addressRegion": "OH",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-216-741-3236"
+}
+</script>
+
+<style>
+    /* Smooth scrolling and base resets */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    :root {
+        --primary-blue: #0a2540;
+        --secondary-blue: #005b96;
+        --accent-gold: #d97706;
+        --light-gray: #f8f9fa;
+        --text-dark: #1e293b;
+        --text-light: #475569;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        overflow-x: hidden;
+    }
+
+    /* Premium Sticky Header with Glassmorphism */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 5%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 1px 15px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .logo-container img {
+        max-height: 65px;
+        transition: transform 0.3s ease;
+    }
+
+    .logo-container img:hover {
+        transform: scale(1.02);
+    }
+
+    /* Desktop Navigation Links */
+    .nav-menu {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+    }
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+    }
+    .nav-link:hover { color: var(--secondary-blue); }
+    .nav-link.active {
+        color: var(--secondary-blue);
+        border-bottom: 2px solid var(--secondary-blue);
+        padding-bottom: 4px;
+    }
+
+    .nav-cta {
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 12px 28px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 91, 150, 0.2);
+        margin-left: 15px;
+    }
+
+    .nav-cta:hover {
+        background-color: var(--primary-blue);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 12px rgba(0, 37, 64, 0.3);
+    }
+
+    /* Hero Section */
+    .hero {
+        background: linear-gradient(rgba(10, 37, 64, 0.88), rgba(10, 37, 64, 0.88)), url('fill_amt_hero_bg.jpg') center/cover no-repeat fixed;
+        color: #ffffff;
+        text-align: center;
+        padding: 140px 20px;
+    }
+
+    .hero h1 {
+        font-size: 3.8rem;
+        font-weight: 800;
+        margin-bottom: 24px;
+        letter-spacing: -1.5px;
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 1.3rem;
+        font-weight: 300;
+        margin-bottom: 45px;
+        color: #e2e8f0;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .btn-primary {
+        background-color: var(--accent-gold);
+        color: #ffffff;
+        padding: 18px 36px;
+        text-decoration: none;
+        font-size: 1.15rem;
+        font-weight: 600;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        display: inline-block;
+        box-shadow: 0 4px 15px rgba(217, 119, 6, 0.3);
+    }
+
+    .btn-primary:hover {
+        background-color: #b45309;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Trust Banner */
+    .trust-banner {
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 40px 20px;
+        flex-wrap: wrap;
+        box-shadow: inset 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .trust-item {
+        text-align: center;
+    }
+
+    .trust-number {
+        display: block;
+        font-size: 2rem;
+        font-weight: 800;
+        color: var(--accent-gold);
+        margin-bottom: 5px;
+    }
+
+    .trust-text {
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        font-weight: 600;
+        color: #e0f2fe;
+    }
+
+    /* Z-Pattern Layout Sections */
+    .split-section {
+        display: flex;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        gap: 60px;
+    }
+
+    .split-reverse {
+        background-color: var(--light-gray);
+        width: 100%;
+    }
+
+    .split-reverse .split-content-wrapper {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 100px 20px;
+        gap: 60px;
+    }
+
+    .split-text {
+        flex: 1;
+    }
+
+    .split-image {
+        flex: 1;
+        position: relative;
+    }
+
+    .split-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        transition: transform 0.5s ease;
+    }
+
+    .split-image:hover img {
+        transform: scale(1.02);
+    }
+
+    .section-label {
+        color: var(--secondary-blue);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .split-text h2 {
+        font-size: 2.5rem;
+        color: var(--primary-blue);
+        margin-top: 0;
+        margin-bottom: 25px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+
+    .split-text p {
+        font-size: 1.15rem;
+        color: var(--text-light);
+        margin-bottom: 20px;
+    }
+
+    .split-text ul {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 30px;
+    }
+
+    .split-text li {
+        font-size: 1.1rem;
+        color: var(--text-dark);
+        margin-bottom: 16px;
+        padding-left: 32px;
+        position: relative;
+        font-weight: 600;
+    }
+
+    .split-text li::before {
+        content: '✔';
+        color: var(--secondary-blue);
+        position: absolute;
+        left: 0;
+        top: 2px;
+        font-size: 1.2rem;
+    }
+
+    /* Upgraded Lead Form Section */
+    .lead-section {
+        background-color: #ffffff;
+        padding: 120px 20px;
+        max-width: 850px;
+        margin: 0 auto;
+        scroll-margin-top: 100px; 
+    }
+
+    .lead-header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .lead-header h2 {
+        font-size: 2.8rem;
+        color: var(--primary-blue);
+        margin-bottom: 15px;
+        letter-spacing: -0.5px;
+    }
+
+    .lead-box {
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        border: 1px solid #f1f5f9;
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .form-group {
+        position: relative;
+    }
+
+    .form-group.full-width {
+        grid-column: 1 / -1;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: var(--text-dark);
+        font-size: 0.95rem;
+    }
+
+    .form-group input, 
+    .form-group select, 
+    .form-group textarea {
+        width: 100%;
+        padding: 14px 16px;
+        border: 2px solid #e2e8f0;
+        border-radius: 6px;
+        font-family: 'Inter', sans-serif;
+        font-size: 1rem;
+        box-sizing: border-box;
+        transition: all 0.3s ease;
+        background-color: #f8fafc;
+    }
+
+    .form-group input:focus, 
+    .form-group select:focus, 
+    .form-group textarea:focus {
+        outline: none;
+        border-color: var(--secondary-blue);
+        background-color: #ffffff;
+        box-shadow: 0 0 0 4px rgba(0, 91, 150, 0.1);
+    }
+
+    .submit-btn {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 18px 32px;
+        border: none;
+        border-radius: 6px;
+        font-size: 1.15rem;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+        transition: all 0.3s ease;
+        margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+        background-color: var(--secondary-blue);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    /* Careers Section */
+    .careers-section {
+        background-color: var(--light-gray);
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 80px 20px 30px;
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding-bottom: 50px;
+        margin-bottom: 30px;
+    }
+
+    .footer-col h4 {
+        color: var(--accent-gold);
+        margin-bottom: 25px;
+        font-size: 1.3rem;
+    }
+
+    .footer-col p, .footer-col a {
+        color: #cbd5e1;
+        margin: 10px 0;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .footer-col a:hover {
+        color: #ffffff;
+    }
+
+    .copyright {
+        text-align: center;
+        color: #94a3b8;
+        font-size: 0.95rem;
+    }
+
+    /* Mobile Floating Action Button (Hidden on Desktop) */
+    .mobile-fab {
+        display: none;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 900px) {
+        .nav-menu { display: none; } /* Hide standard nav on mobile */
+        
+        .split-section, .split-reverse .split-content-wrapper {
+            flex-direction: column;
+            gap: 40px;
+            padding: 60px 20px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+        }
+        .trust-banner {
+            gap: 40px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .form-grid {
+            grid-template-columns: 1fr;
+        }
+        .lead-box {
+            padding: 30px 20px;
+        }
+        .hero h1 {
+            font-size: 2.3rem;
+        }
+        
+        .mobile-fab {
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--accent-gold);
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            z-index: 2000;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+        }
+        
+        body {
+            padding-bottom: 60px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <a href="https://www.amtcleveland.com/"><img src="fill_amt_logo.png" alt="Applied Metals Technologies Logo"></a>
+    </div>
+
+    <nav class="nav-menu">
+        <a href="https://www.amtcleveland.com/" class="nav-link active">Home</a>
+        <a href="https://www.amtcleveland.com/about-amt" class="nav-link">About AMT</a>
+        <a href="https://www.amtcleveland.com/capabilities" class="nav-link">Capabilities</a>
+        <a href="https://www.amtcleveland.com/markets" class="nav-link">Markets</a>
+        <a href="https://www.amtcleveland.com/about-amt/career-opportunities" class="nav-link">Careers</a>
+        <a href="#quote" class="nav-cta">Partner With Us</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Elite Industrial Coating & Robotic Finishing</h1>
+        <p>Providing machining, polishing, and specialized finishing to prominent OEMs that demand nothing but the best in quality, service, and price.</p>
+        <div>
+            <a href="#quote" class="btn-primary">Request a Consultation</a>
+        </div>
+    </section>
+
+    <section class="trust-banner">
+        <div class="trust-item">
+            <span class="trust-number">Est. 2001</span>
+            <span class="trust-text">Legacy of Excellence</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-number">Tier 1 & 2</span>
+            <span class="trust-text">OEM Supplier</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-number">180,000 sq ft</span>
+            <span class="trust-text">Total Facility Space</span>
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Who We Are</span>
+            <h2>A Certified Women's Business Enterprise</h2>
+            <p>Established in 2001, Applied Metals Technologies, Ltd. (AMT) has grown into an industry leader. We operate out of two separate, massive facilities located in the Cleveland, Ohio suburbs.</p>
+            <p>Our strategic locations provide fast inter-connection to I-80 and other local highways, drastically reducing logistics and transportation costs for our partners across North America.</p>
+        </div>
+        <div class="split-image">
+            <img src="fill_amt_facility.jpg" alt="Applied Metals Technologies Facility Exterior" loading="lazy">
+        </div>
+    </section>
+
+    <section class="split-reverse">
+        <div class="split-content-wrapper">
+            <div class="split-text">
+                <span class="section-label">Comprehensive Solutions</span>
+                <h2>Advanced Finishing Services</h2>
+                <p>We leverage cutting-edge robotics and specialized techniques to deliver flawless results for the automotive, aerospace, and commercial sectors. Our core services include:</p>
+                <ul>
+                    <li>High-performance Liquid Paint applications.</li>
+                    <li>Durable Electrostatic Powder-Coating.</li>
+                    <li>Precision Robotic Finishing and Polishing.</li>
+                    <li>Specialized Lost Wax Patterns.</li>
+                </ul>
+            </div>
+            <div class="split-image">
+                <img src="fill_robotic_finishing.jpg" alt="Robotic finishing machinery in action" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Uncompromising Quality</span>
+            <h2>Third-Party Certified Since 2004</h2>
+            <p>Quality is not just a buzzword; it is hardwired into our operations. We have been ISO 9001:2015 certified for decades, proving our dedication to consistent, high-level manufacturing standards.</p>
+            <ul>
+                <li>Trusted Tier 1 and Tier 2 supplier to major OEMs.</li>
+                <li>Rigorous environmental testing and durability checks.</li>
+                <li>Environmentally friendly, water-based, and electrostatic paint options.</li>
+            </ul>
+        </div>
+        <div class="split-image">
+            <img src="fill_quality_inspection.jpg" alt="Quality assurance and inspection process" loading="lazy">
+        </div>
+    </section>
+
+    <section class="lead-section" id="quote">
+        <div class="lead-header">
+            <h2>Partner With AMT Today</h2>
+            <p style="color: var(--text-light); font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Submit your project specifications below. Our engineering and finishing experts will review your needs and contact you promptly.</p>
+        </div>
+        
+        <div class="lead-box">
+            <form action="YOUR_FORM_ENDPOINT_HERE" method="POST">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name *</label>
+                        <input type="text" id="company" name="company" autocomplete="organization" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Business Email *</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="service">Required Service</label>
+                        <select id="service" name="service">
+                            <option value="">Select a Service</option>
+                            <option value="liquid-paint">Liquid Paint</option>
+                            <option value="powder-coating">Electrostatic Powder-Coating</option>
+                            <option value="robotic-finishing">Robotic Finishing</option>
+                            <option value="lost-wax">Lost Wax Patterns</option>
+                            <option value="other">Other / Multiple</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="details">Project Specifications</label>
+                        <textarea id="details" name="details" rows="5" placeholder="Please describe your project requirements, materials, and volume..."></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <button type="submit" class="submit-btn">Submit Inquiry</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="careers-section" id="careers">
+        <div style="max-width: 750px; margin: 0 auto;">
+            <h2 style="font-size: 2.5rem; color: var(--primary-blue); margin-bottom: 20px; letter-spacing: -0.5px;">Join the AMT Family</h2>
+            <p style="font-size: 1.15rem; color: var(--text-light); margin-bottom: 35px;">We are rapidly growing and looking for individuals who want to build a long-term career. We promote from within and heavily invest in our team.</p>
+            <a href="https://www.amtcleveland.com/about-amt/career-opportunities" class="btn-primary" style="background-color: var(--secondary-blue); box-shadow: none;">View Career Opportunities</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Applied Metals Technologies, Ltd.</h4>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A Certified Women's Business Enterprise providing world-class machining, polishing, and finishing.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Locations</h4>
+            <p>Cleveland, Ohio Suburbs</p>
+            <p>180,000 sq ft combined footprint</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Phone: (216) 741-3236</p>
+            <p>Email: <a href="mailto:HR@amtcleveland.com">HR@amtcleveland.com</a></p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 Applied Metals Technologies, Ltd. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<a href="#quote" class="mobile-fab">Partner With Us</a>
+
+</body>
+</html>

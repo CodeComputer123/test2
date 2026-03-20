@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Applied Metals Technologies operates high-speed production-grade horizontal milling centers for precision machining and turnkey finishing services.">
+<meta name="keywords" content="horizontal milling centers, CNC machining Cleveland, production-grade machining, automated machining Ohio, AMT machining capabilities">
+
+<meta property="og:title" content="Precision Machining | Applied Metals Technologies">
+<meta property="og:description" content="From raw material to final coating, AMT provides high-speed automated machining and turnkey finishing solutions for OEM partners.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="fill_cnc_machining_hero.jpg">
+
+<title>Precision Machining | Applied Metals Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Precision Machining",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Applied Metals Technologies, Ltd."
+  },
+  "description": "High-speed production-grade horizontal milling and automated CNC machining services."
+}
+</script>
+
+<style>
+    /* Base Styles matching the Design System */
+    html { scroll-behavior: smooth; }
+    :root {
+        --primary-blue: #0a2540;
+        --secondary-blue: #005b96;
+        --accent-gold: #d97706;
+        --light-gray: #f8f9fa;
+        --text-dark: #1e293b;
+        --text-light: #475569;
+        --border-color: #e2e8f0;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: var(--text-dark);
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        overflow-x: hidden;
+    }
+
+    /* Premium Sticky Header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 5%;
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 1px 15px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .logo-container img { max-height: 65px; transition: transform 0.3s ease; }
+    .logo-container img:hover { transform: scale(1.02); }
+    
+    .nav-menu { display: flex; gap: 30px; align-items: center; }
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+    }
+    .nav-link:hover { color: var(--secondary-blue); }
+    .nav-link.active { color: var(--secondary-blue); border-bottom: 2px solid var(--secondary-blue); padding-bottom: 4px; }
+    
+    .nav-cta {
+        background-color: var(--secondary-blue);
+        color: #ffffff;
+        padding: 12px 28px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 91, 150, 0.2);
+        margin-left: 15px;
+    }
+    .nav-cta:hover {
+        background-color: var(--primary-blue);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 12px rgba(0, 37, 64, 0.3);
+    }
+
+    /* Subpage Hero Section */
+    .service-hero {
+        background: linear-gradient(rgba(10, 37, 64, 0.88), rgba(10, 37, 64, 0.88)), url('fill_cnc_machining_hero.jpg') center/cover no-repeat fixed;
+        color: #ffffff;
+        text-align: center;
+        padding: 120px 20px 80px;
+    }
+    .service-hero h1 { font-size: 3.5rem; margin-bottom: 15px; letter-spacing: -1px; }
+    .service-hero p { font-size: 1.25rem; color: #e2e8f0; max-width: 800px; margin: 0 auto; font-weight: 300; }
+
+    /* Breadcrumbs */
+    .breadcrumbs {
+        padding: 20px 5%;
+        background-color: var(--light-gray);
+        border-bottom: 1px solid var(--border-color);
+        font-size: 0.9rem;
+        color: var(--text-light);
+    }
+    .breadcrumbs a { color: var(--secondary-blue); text-decoration: none; font-weight: 600; }
+    .breadcrumbs a:hover { text-decoration: underline; }
+    .breadcrumbs span { margin: 0 10px; color: #94a3b8; }
+
+    /* Z-Pattern Layout Sections */
+    .split-section {
+        display: flex;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 90px 20px;
+        gap: 60px;
+    }
+    .split-reverse {
+        background-color: var(--light-gray);
+        width: 100%;
+    }
+    .split-reverse .split-content-wrapper {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 90px 20px;
+        gap: 60px;
+    }
+    .split-text { flex: 1; }
+    .split-image { flex: 1; position: relative; }
+    .split-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        transition: transform 0.5s ease;
+    }
+    .split-image:hover img { transform: scale(1.02); }
+
+    .section-label {
+        color: var(--secondary-blue);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+        display: block;
+    }
+    .split-text h2 {
+        font-size: 2.3rem;
+        color: var(--primary-blue);
+        margin-top: 0;
+        margin-bottom: 20px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+    .split-text p {
+        font-size: 1.15rem;
+        color: var(--text-light);
+        margin-bottom: 20px;
+    }
+
+    .feature-list {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 25px;
+    }
+    .feature-list li {
+        font-size: 1.1rem;
+        color: var(--text-dark);
+        margin-bottom: 14px;
+        padding-left: 32px;
+        position: relative;
+        font-weight: 600;
+    }
+    .feature-list li::before {
+        content: '✔';
+        color: var(--secondary-blue);
+        position: absolute;
+        left: 0;
+        top: 2px;
+        font-size: 1.2rem;
+    }
+
+    /* Action Banner */
+    .action-banner {
+        background-color: var(--primary-blue);
+        color: #ffffff;
+        padding: 90px 20px;
+        text-align: center;
+        margin-top: 40px;
+    }
+    .action-banner h2 { font-size: 2.5rem; color: #ffffff; margin-bottom: 20px; letter-spacing: -0.5px; }
+    .action-banner p { font-size: 1.15rem; color: #cbd5e1; max-width: 650px; margin: 0 auto 35px; }
+    
+    .btn-primary {
+        background-color: var(--accent-gold);
+        color: #ffffff;
+        padding: 16px 36px;
+        text-decoration: none;
+        font-size: 1.15rem;
+        font-weight: 600;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+        display: inline-block;
+        box-shadow: 0 4px 15px rgba(217, 119, 6, 0.3);
+    }
+    .btn-primary:hover {
+        background-color: #b45309;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(217, 119, 6, 0.4);
+    }
+
+    /* Footer */
+    footer { background-color: var(--primary-blue); color: #ffffff; padding: 60px 20px 30px; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding-bottom: 40px;
+        margin-bottom: 30px;
+        text-align: left;
+    }
+    .footer-col h4 { color: var(--accent-gold); margin-bottom: 20px; font-size: 1.2rem; }
+    .footer-col p, .footer-col a { color: #cbd5e1; margin: 8px 0; text-decoration: none; }
+    .copyright { color: #94a3b8; font-size: 0.9rem; }
+
+    /* Mobile Floating Action Button */
+    .mobile-fab { display: none; }
+
+    @media (max-width: 900px) {
+        .nav-menu { display: none; }
+        .split-section, .split-reverse .split-content-wrapper {
+            flex-direction: column;
+            gap: 40px;
+            padding: 60px 20px;
+        }
+        .service-hero h1 { font-size: 2.8rem; }
+    }
+
+    @media (max-width: 600px) {
+        .mobile-fab {
+            display: block;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--accent-gold);
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            text-decoration: none;
+            z-index: 2000;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.15);
+        }
+        body { padding-bottom: 60px; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <a href="https://www.amtcleveland.com/"><img src="fill_amt_logo.png" alt="Applied Metals Technologies Logo"></a>
+    </div>
+    <nav class="nav-menu">
+        <a href="https://www.amtcleveland.com/" class="nav-link">Home</a>
+        <a href="https://www.amtcleveland.com/about-amt" class="nav-link">About AMT</a>
+        <a href="https://www.amtcleveland.com/capabilities" class="nav-link active">Capabilities</a>
+        <a href="https://www.amtcleveland.com/markets" class="nav-link">Markets</a>
+        <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="nav-cta">Contact Us</a>
+    </nav>
+</header>
+
+<div class="breadcrumbs">
+    <a href="https://www.amtcleveland.com/">Home</a> <span>/</span> 
+    <a href="https://www.amtcleveland.com/capabilities">Capabilities</a> <span>/</span> 
+    Machining
+</div>
+
+<main>
+    <section class="service-hero">
+        <h1>Precision Machining Services</h1>
+        <p>Utilizing high-speed production-grade milling centers to deliver exact specifications for industry-leading manufacturers.</p>
+    </section>
+
+    <section class="split-section">
+        <div class="split-text">
+            <span class="section-label">Advanced CNC Technology</span>
+            <h2>Production-Grade Horizontal Milling</h2>
+            <p>Applied Metals Technologies operates state-of-the-art horizontal milling centers specifically engineered for high-speed production. Our automated machining capabilities ensure that complex parts are fabricated with unparalleled precision and consistency.</p>
+            <ul class="feature-list">
+                <li>Fully automated CNC machining centers.</li>
+                <li>Tight tolerances for complex aerospace and automotive parts.</li>
+                <li>Scalable capacity for high-volume production runs.</li>
+            </ul>
+        </div>
+        <div class="split-image">
+            <img src="fill_automated_cnc.jpg" alt="Part being machined in automated CNC machining center" loading="lazy">
+        </div>
+    </section>
+
+    <section class="split-reverse">
+        <div class="split-content-wrapper">
+            <div class="split-text">
+                <span class="section-label">Single-Source Partner</span>
+                <h2>Complete Turnkey Solutions</h2>
+                <p>Managing multiple vendors increases logistics costs and extends lead times. If you have a need for machined parts, AMT has the unique capability to handle the entire process internally.</p>
+                <p>We take your product from raw material machining directly into our automated coating, polishing, and finishing lines. This streamlined approach guarantees a higher quality final product and a faster time to market.</p>
+            </div>
+            <div class="split-image">
+                <img src="fill_machining_to_finishing.jpg" alt="Machined parts advancing to the finishing process" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="action-banner">
+        <h2>Start Your Next Machining Project</h2>
+        <p>Send us your specifications. Our engineering team will review your requirements and provide a competitive quote for your machining and finishing needs.</p>
+        <a href="https://www.amtcleveland.com/about-amt/contact-amt" class="btn-primary">Request a Quote</a>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Applied Metals Technologies, Ltd.</h4>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A Certified Women's Business Enterprise providing world-class machining, polishing, and finishing.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Locations</h4>
+            <p>1040 Valley Belt Rd.</p>
+            <p>Brooklyn Heights, OH 44131</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Phone: (216) 741-3236</p>
+            <p>Email: <a href="mailto:sales@amtcleveland.com">sales@amtcleveland.com</a></p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2026 Applied Metals Technologies, Ltd. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<a href="https://www.amtcleveland.com/about-amt/contact-amt" class="mobile-fab">Request a Quote</a>
+
+</body>
+</html>
